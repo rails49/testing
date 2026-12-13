@@ -1,5 +1,10 @@
 # rails49-testing
 
+> The code moved to the folder
+> [`testing/`](https://github.com/rails49/rails49/tree/main/testing) of
+> `rails49/rails49`. This repository is archived. Its open issues were
+> transferred to `rails49/rails49`. Its tags and closed issues stay here.
+
 Test helpers shared by the rails49 repositories that run a real `mosquitto` in
 their tests.
 
